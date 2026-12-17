@@ -66,15 +66,75 @@
 
 Bottomless provides a subscription coffee service that delivers fresh coffee to customers on a rotating schedule. The company offers customizable coffee selections, flexible delivery intervals, and a user-friendly online platform for managing subscriptions and orders. Founded with support from Y Combinator, Bottomless aims to simplify coffee consumption for households and offices, ensuring a constant supply of high-quality beans without the hassle of manual reordering.
 
-**Areas:** Company
+**Areas:** Coffee · Subscription · Delivery · E-commerce · SaaS
 
 ## Bottomless on APIs.io
 
 Everything profiled for Bottomless is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/bottomless/](https://apis.io/providers/bottomless/)** — or go straight to one of the APIs or properties below.
 
+### APIs (33)
+
+- [Bottomless Agent API](https://apis.io/apis/bottomless/bottomless-agent-api/) — The agent API from Bottomless, for agent.
+- [Bottomless Command API](https://apis.io/apis/bottomless/bottomless-command-api/) — Experimental command routes.
+- [Bottomless Config API](https://apis.io/apis/bottomless/bottomless-config-api/) — Location-scoped configuration routes.
+- [Bottomless Credential API](https://apis.io/apis/bottomless/bottomless-credential-api/) — The credential API from Bottomless, for credential.
+- [Bottomless Debug API](https://apis.io/apis/bottomless/bottomless-debug-api/) — The debug API from Bottomless, for debug.
+- [Bottomless Event API](https://apis.io/apis/bottomless/bottomless-event-api/) — Experimental event stream routes.
+- [Bottomless Experimental API](https://apis.io/apis/bottomless/bottomless-experimental-api/) — The experimental API from Bottomless, for experimental.
+- [Bottomless Filesystem API](https://apis.io/apis/bottomless/bottomless-filesystem-api/) — Experimental location-scoped filesystem routes.
+- [Bottomless Flag API](https://apis.io/apis/bottomless/bottomless-flag-api/) — Experimental feature flag routes.
+- [Bottomless Form API](https://apis.io/apis/bottomless/bottomless-form-api/) — Location form routes.
+- [Bottomless Generate API](https://apis.io/apis/bottomless/bottomless-generate-api/) — Experimental one-shot generation routes.
+- [Bottomless Integration API](https://apis.io/apis/bottomless/bottomless-integration-api/) — Integration discovery and authentication routes.
+- [Bottomless Location API](https://apis.io/apis/bottomless/bottomless-location-api/) — The location API from Bottomless, for location.
+- [Bottomless MCP API](https://apis.io/apis/bottomless/bottomless-mcp-api/) — MCP server and resource routes.
+- [Bottomless Migration API](https://apis.io/apis/bottomless/bottomless-migration-api/) — The migration API from Bottomless, for migration.
+- [Bottomless Model API](https://apis.io/apis/bottomless/bottomless-model-api/) — Experimental model routes.
+- [Bottomless Permission API](https://apis.io/apis/bottomless/bottomless-permission-api/) — Experimental permission routes.
+- [Bottomless Persistent Pty API](https://apis.io/apis/bottomless/bottomless-persistentpty-api/) — Prototype persistent PTY routes.
+- [Bottomless Plugin API](https://apis.io/apis/bottomless/bottomless-plugin-api/) — Experimental plugin routes.
+- [Bottomless Project API](https://apis.io/apis/bottomless/bottomless-project-api/) — Project routes.
+- [Bottomless Provider API](https://apis.io/apis/bottomless/bottomless-provider-api/) — Experimental provider routes.
+- [Bottomless Pty API](https://apis.io/apis/bottomless/bottomless-pty-api/) — Experimental location-scoped PTY routes.
+- [Bottomless Reference API](https://apis.io/apis/bottomless/bottomless-reference-api/) — Location-scoped project references.
+- [Bottomless Rpc API](https://apis.io/apis/bottomless/bottomless-rpc-api/) — Plugin RPC routes.
+- [Bottomless Server API](https://apis.io/apis/bottomless/bottomless-server-api/) — The server API from Bottomless, for server.
+- [Bottomless Session API](https://apis.io/apis/bottomless/bottomless-session-api/) — Experimental message routes.
+- [Bottomless Shell API](https://apis.io/apis/bottomless/bottomless-shell-api/) — Location-scoped shell command routes.
+- [Bottomless Skill API](https://apis.io/apis/bottomless/bottomless-skill-api/) — Experimental skill routes.
+- [Bottomless Usage API](https://apis.io/apis/bottomless/bottomless-usage-api/) — Experimental usage limit routes.
+- [Bottomless VCS API](https://apis.io/apis/bottomless/bottomless-vcs-api/) — Location-scoped version control routes.
+- [Bottomless Voice API](https://apis.io/apis/bottomless/bottomless-voice-api/) — Experimental server-brokered voice session routes.
+- [Bottomless Websearch API](https://apis.io/apis/bottomless/bottomless-websearch-api/) — Location-scoped web search routes.
+- [Bottomless Worktree API](https://apis.io/apis/bottomless/bottomless-worktree-api/) — Project-based worktree management routes.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Bottomless Webhooks](https://apis.io/asyncapis/bottomless/bottomless-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Bottomless Agentic Access](https://apis.io/agentic-access/bottomless/bottomless-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Bottomless Context](https://apis.io/jsonld/bottomless/bottomless-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Bottomless API Rules](https://apis.io/rules/bottomless/bottomless-rules/)
 
 #### Security (1)
 
@@ -87,6 +147,12 @@ Authentication, trust centre, and vulnerability disclosure.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://bottomless.com)
+- [Documentation](https://www.bottomless.com/)
+- [Support](https://www.bottomless.com/contact)
+- [Blog](https://www.bottomless.com/blog)
+- [Terms of service](https://www.bottomless.com/terms-of-service.html)
+- [Privacy policy](https://www.bottomless.com/privacy.html)
+- [GitHub](https://github.com/bottomless)
 
 ## API Evangelist rating
 
